@@ -1,0 +1,75 @@
+body {
+    background-color: #1F1F1F;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+p{
+    font-style: italic;
+}
+.head {
+    background-color: #2C2C2C;
+    color: #ECD9B0;
+    padding-top: 30px;
+    text-align: center;
+    height: 150px;
+}
+
+/*  Ticker container */
+.tickerone-wrapper,
+.tickertwo-wrapper,
+.tickerthree-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+/*  Animate the row, not individual images */
+.tickerone,
+.tickertwo,
+.tickerthree {
+    display: flex;
+    width: max-content;
+}
+
+/* Images */
+.tickerone img,
+.tickertwo img,
+.tickerthree img{
+    width: 300px; /* or whatever fits your layout */
+    margin-right: 0;
+    flex-shrink: 0;
+}
+
+/* Scroll right (left to right) */
+.tickerone,.tickerthree {
+    animation: scroll-right 10s linear infinite;
+    animation-delay: 0s;
+}
+
+@keyframes scroll-right {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+/* Scroll left (right to left) */
+.tickertwo {
+    animation: scroll-left 10s linear infinite;
+    animation-delay: 0s;
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
